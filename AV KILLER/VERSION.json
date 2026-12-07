@@ -1,0 +1,15 @@
+{
+    "platforms":  {
+                      "windows-x86_64":  {
+                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSaWlpT3NXUUpienJjdEo0NHRGc2l6NkpkT2kvZDIzT1lZbTJEczBHd01LNTBiZUhLd2kxbWNXbTBaVFpjREV4NmI3NlNCSGZSRURxU2tDWjF0VUVqYzRUZUlWWnExNmcwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MjU5MjIyCWZpbGU6RVJTIFRlY2ggQVYgS0lMTEVSXzYuOS4yOV94NjQtc2V0dXAuZXhlCno3OEFUSmQ4N0E0STFPTEUvV2FSbVMyZEllNnp3MWdOTEJNREhuajkvYlRnMjNZaEpyUGp4NzdYRUtOM3FtaFRZVE1rNnVMS3hFdnJWdGVlbTNWOEJBPT0K",
+                                             "url":  "https://ers-tech.net/updates/av-killer/6.9.29/ERS%20Tech%20AV%20KILLER_6.9.29_x64-setup.exe"
+                                         }
+                  },
+    "pub_date":  "2026-12-03T00:53:42Z",
+    "version":  "6.9.29",
+    "notes":  "ERS AV KILLER 6.9.29: 1) 登录界面新增自助购买卡密跳转入口 (https://ers-tech.net/faka)，支持客户自主购买卡密；2) 登录页新增一键跳转「卡密注册」快捷引导，自助注册账号更顺畅；3) 优化登录窗口小尺寸屏幕自适应滚动。",
+    "allowed_versions":  [
+                             "6.9.28",
+                             "6.9.29"
+                         ]
+}
